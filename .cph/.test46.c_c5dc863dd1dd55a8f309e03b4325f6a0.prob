@@ -1,0 +1,1 @@
+{"name":"Local: test46","url":"c:\\Users\\samin\\CP VS Code\\Test\\test46.c","tests":[{"id":1750760736389,"input":"100 50 60\n100 50 50\n100 0 100\n1 0 100\n15 1 15","output":"59\n50\n27\n100\n1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\samin\\CP VS Code\\Test\\test46.c","group":"local","local":true}
